@@ -35,7 +35,7 @@ function scoreText(match) {
 
 function videoLink(match) {
   return match.video
-    ? `<a href="${escapeHtml(match.video)}" target="_blank" rel="noreferrer">Video</a>`
+    ? `<a class="video-link" href="${escapeHtml(match.video)}" target="_blank" rel="noreferrer">Video</a>`
     : `<span class="muted">No video</span>`;
 }
 
@@ -171,7 +171,7 @@ function renderEventPage(data) {
 }
 
 async function main() {
-  const data = await fetch("data/site.json").then((response) => response.json());
+  const data = await fetch(`data/site.json?t=${Date.now()}`, { cache: "no-store" }).then((response) => response.json());
   if (page === "format") {
     renderFormatPage(data);
     return;
