@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-01T16:06:52.367866+00:00",
+  "updatedAt": "2027-01-01T16:09:21.217101+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -10,6 +10,714 @@
     "Standard"
   ],
   "events": [
+    {
+      "id": "fd71681c-0346-46a5-a333-1a0492eae0cd",
+      "name": "Free entry Pauper — Fri 1 Jan",
+      "format": "Pauper",
+      "startsAt": "2027-01-01T12:00:00.000Z",
+      "date": "2027-01-01",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/fd71681c-0346-46a5-a333-1a0492eae0cd",
+      "players": [
+        "beefyburger",
+        "brunogrull",
+        "BuffetKing69",
+        "danderdag",
+        "FetchingDual",
+        "Hexproof#LPLodi",
+        "hraccislo7",
+        "JYKSIU10",
+        "lubiepizze",
+        "mhwensendoza",
+        "montix",
+        "nagisa",
+        "Oscarredo",
+        "pauersson",
+        "RebbsteR",
+        "Rodbarrel",
+        "SalvoPowerMagic93",
+        "Snogues",
+        "SuperLuckyHappyLife",
+        "Trashmaster_Reyes",
+        "Wad",
+        "Zanek"
+      ],
+      "playerCount": 22,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "lubiepizze",
+              "b": "beefyburger",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "pauersson",
+              "b": "SalvoPowerMagic93",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "brunogrull",
+              "b": "Hexproof#LPLodi",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "nagisa",
+              "b": "BuffetKing69",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "SuperLuckyHappyLife",
+              "b": "danderdag",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "RebbsteR",
+              "b": "Wad",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Snogues",
+              "b": "Oscarredo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Trashmaster_Reyes",
+              "b": "Rodbarrel",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "mhwensendoza",
+              "b": "Zanek",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "FetchingDual",
+              "b": "montix",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "JYKSIU10",
+              "b": "hraccislo7",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "brunogrull",
+              "b": "danderdag",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "SalvoPowerMagic93",
+              "b": "FetchingDual",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "hraccislo7",
+              "b": "Rodbarrel",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Oscarredo",
+              "b": "RebbsteR",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "mhwensendoza",
+              "b": "BuffetKing69",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "lubiepizze",
+              "b": "nagisa",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "beefyburger",
+              "b": "Wad",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "JYKSIU10",
+              "b": "Trashmaster_Reyes",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Snogues",
+              "b": "pauersson",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Hexproof#LPLodi",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "swiss",
+          "label": "Round 3",
+          "matches": [
+            {
+              "a": "brunogrull",
+              "b": "Rodbarrel",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "FetchingDual",
+              "b": "Oscarredo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "mhwensendoza",
+              "b": "lubiepizze",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Hexproof#LPLodi",
+              "b": "RebbsteR",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "hraccislo7",
+              "b": "danderdag",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Trashmaster_Reyes",
+              "b": "BuffetKing69",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "pauersson",
+              "b": "JYKSIU10",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "kind": "swiss",
+          "label": "Round 4",
+          "matches": [
+            {
+              "a": "Rodbarrel",
+              "b": "FetchingDual",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "mhwensendoza",
+              "b": "brunogrull",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Oscarredo",
+              "b": "Trashmaster_Reyes",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "lubiepizze",
+              "b": "RebbsteR",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "danderdag",
+              "b": "JYKSIU10",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "hraccislo7",
+              "b": "BuffetKing69",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "pauersson",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "kind": "swiss",
+          "label": "Round 5",
+          "matches": [
+            {
+              "a": "Rodbarrel",
+              "b": "mhwensendoza",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "brunogrull",
+              "b": "FetchingDual",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Trashmaster_Reyes",
+              "b": "danderdag",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "lubiepizze",
+              "b": "hraccislo7",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Oscarredo",
+              "b": "pauersson",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "kind": "elimination",
+          "label": "Quarterfinals",
+          "matches": [
+            {
+              "a": "Rodbarrel",
+              "b": "hraccislo7",
+              "seedA": 1,
+              "seedB": 8,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "lubiepizze",
+              "b": "mhwensendoza",
+              "seedA": 4,
+              "seedB": 5,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "brunogrull",
+              "b": "Oscarredo",
+              "seedA": 2,
+              "seedB": 7,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "danderdag",
+              "b": "Trashmaster_Reyes",
+              "seedA": 3,
+              "seedB": 6,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "hraccislo7",
+              "b": "mhwensendoza",
+              "seedA": 8,
+              "seedB": 5,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "brunogrull",
+              "b": "danderdag",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "mhwensendoza",
+              "b": "brunogrull",
+              "seedA": 5,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 6,
+          "kind": "elimination",
+          "label": "Quarterfinals",
+          "matches": [
+            {
+              "a": "Rodbarrel",
+              "b": "hraccislo7",
+              "seedA": 1,
+              "seedB": 8,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "lubiepizze",
+              "b": "mhwensendoza",
+              "seedA": 4,
+              "seedB": 5,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "brunogrull",
+              "b": "Oscarredo",
+              "seedA": 2,
+              "seedB": 7,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "danderdag",
+              "b": "Trashmaster_Reyes",
+              "seedA": 3,
+              "seedB": 6,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "hraccislo7",
+              "b": "mhwensendoza",
+              "seedA": 8,
+              "seedB": 5,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "brunogrull",
+              "b": "danderdag",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "mhwensendoza",
+              "b": "brunogrull",
+              "seedA": 5,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "mhwensendoza"
+    },
     {
       "id": "82e06f4d-47ca-48e5-8fca-28f99cdce391",
       "name": "Free entry Pauper — Fri 1 Jan",
@@ -6660,7 +7368,6 @@
         "entrezombies",
         "FFFMagic",
         "frogpukes",
-        "GiovaSanti86",
         "gumenezes",
         "keittomasa",
         "Kergio",
@@ -6676,6 +7383,7 @@
         "RafaelMary",
         "RhinoVostok ITA",
         "Rob4287",
+        "SalvoPowerMagic93",
         "seer",
         "sergeantdidle",
         "smoothOperator",
@@ -6859,7 +7567,7 @@
               "video": ""
             },
             {
-              "a": "GiovaSanti86",
+              "a": "SalvoPowerMagic93",
               "b": "Browt",
               "seedA": null,
               "seedB": null,
@@ -7054,7 +7762,7 @@
             },
             {
               "a": "pelos",
-              "b": "GiovaSanti86",
+              "b": "SalvoPowerMagic93",
               "seedA": null,
               "seedB": null,
               "gamesA": 2,
@@ -7769,7 +8477,6 @@
         "First_Ink",
         "FuransuHime",
         "giongiongiongion",
-        "GiovaSanti86",
         "hello?",
         "hraccislo7",
         "Jack [LPCSG]",
@@ -7796,6 +8503,7 @@
         "Ramfred",
         "Rombonji",
         "SakkoFood",
+        "SalvoPowerMagic93",
         "Shadow_Ghost",
         "slacked",
         "spebbers",
@@ -7820,7 +8528,7 @@
           "matches": [
             {
               "a": "ataraxa",
-              "b": "GiovaSanti86",
+              "b": "SalvoPowerMagic93",
               "seedA": null,
               "seedB": null,
               "gamesA": 2,
@@ -9690,8 +10398,8 @@
         "kennethmagic",
         "Khanlime",
         "Louie Albert_Reyes",
+        "mhwensendoza",
         "Millenium Bacon",
-        "pishbol",
         "Shadowstein",
         "uberlegen",
         "Uzucrack_Naruto"
@@ -9782,7 +10490,7 @@
             },
             {
               "a": "Uzucrack_Naruto",
-              "b": "pishbol",
+              "b": "mhwensendoza",
               "seedA": null,
               "seedB": null,
               "gamesA": 1,
