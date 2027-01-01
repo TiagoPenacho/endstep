@@ -6,7 +6,7 @@ Public site: https://tiagopenacho.github.io/endstep/
 
 ## What the site shows
 
-- The main menu lists every format, plus Endstep stream videos
+- The main menu lists every format, then Endstep, Stream, and Videos
 - Each format page lists every finished tournament in that format
 - Each tournament page shows the top cut when the event had elimination rounds
 - Every round is listed, with match video links when a video is uploaded

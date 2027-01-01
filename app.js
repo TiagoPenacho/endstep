@@ -1,4 +1,3 @@
-const VIDEOS_URL = "https://www.youtube.com/channel/UCtBeVgJLiADWHRD2T4l9FrQ";
 const menu = document.getElementById("main-menu");
 const page = document.body.dataset.page;
 
@@ -91,7 +90,9 @@ function renderMenu(data, currentFormat) {
       const current = format === currentFormat ? ' aria-current="page"' : "";
       return `<a href="${escapeHtml(formatHref(format))}"${current}>${escapeHtml(format)}</a>`;
     }),
-    `<a href="${VIDEOS_URL}" target="_blank" rel="noreferrer">Endstep stream videos</a>`,
+    `<a href="https://endstep.cc" target="_blank" rel="noreferrer">Endstep</a>`,
+    `<a href="https://www.twitch.tv/tiagopenacho" target="_blank" rel="noreferrer">Stream</a>`,
+    `<a href="https://www.youtube.com/channel/UCtBeVgJLiADWHRD2T4l9FrQ" target="_blank" rel="noreferrer">Videos</a>`,
   ].join("");
 }
 
