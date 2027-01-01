@@ -106,6 +106,11 @@ def load_videos() -> dict[str, str]:
             if not isinstance(item, dict) or not item.get("url"):
                 continue
             match_id = str(item.get("matchId") or "")
+            if not match_id:
+                video = Path(str(item.get("video") or ""))
+                sidecar = video.with_suffix(".youtube.json")
+                if sidecar.exists():
+                    match_id = str(load_json(sidecar).get("matchId") or "")
             if match_id:
                 urls[match_id] = str(item["url"])
             elif key and "-" in str(key):
