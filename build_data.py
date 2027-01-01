@@ -226,6 +226,8 @@ def event_from_payload(payload: dict, videos: dict[str, str]) -> dict | None:
 
 def fetch_payloads(refresh: bool) -> None:
     RAW.mkdir(parents=True, exist_ok=True)
+    if not refresh and any(RAW.glob("*.json")):
+        return
     client = host_client()
     for tournament_id in known_ids(client):
         cache = RAW / f"{tournament_id}.json"
