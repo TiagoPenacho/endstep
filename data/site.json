@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-01T20:16:53.853251+00:00",
+  "updatedAt": "2027-01-01T20:24:38.328702+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -10,6 +10,139 @@
     "Standard"
   ],
   "events": [
+    {
+      "id": "ed1c36dc-7a5f-4881-8749-c21a6b269ca6",
+      "name": "Free entry Pauper — Fri 1 Jan",
+      "format": "Pauper",
+      "startsAt": "2027-01-01T18:00:00.000Z",
+      "date": "2027-01-01",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/ed1c36dc-7a5f-4881-8749-c21a6b269ca6",
+      "players": [
+        "Bibap95",
+        "Charu_",
+        "elminster",
+        "guest_DSS0R5YA"
+      ],
+      "playerCount": 4,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "elminster",
+              "b": "Bibap95",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 0,
+              "result": "double_no_show",
+              "status": "double_no_show",
+              "video": ""
+            },
+            {
+              "a": "Charu_",
+              "b": "guest_DSS0R5YA",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "Charu_",
+              "b": "elminster",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "guest_DSS0R5YA",
+              "b": "Bibap95",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "swiss",
+          "label": "Round 3",
+          "matches": [
+            {
+              "a": "Charu_",
+              "b": "guest_DSS0R5YA",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "Charu_",
+              "b": "guest_DSS0R5YA",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 4,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "Charu_",
+              "b": "guest_DSS0R5YA",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "guest_DSS0R5YA"
+    },
     {
       "id": "2780a853-6dab-4895-b270-eee40d06bb86",
       "name": "Free entry Pauper — Fri 1 Jan",
