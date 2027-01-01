@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-01T19:53:58.344694+00:00",
+  "updatedAt": "2027-01-01T20:08:36.764765+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -10,6 +10,885 @@
     "Standard"
   ],
   "events": [
+    {
+      "id": "2780a853-6dab-4895-b270-eee40d06bb86",
+      "name": "Free entry Pauper — Fri 1 Jan",
+      "format": "Pauper",
+      "startsAt": "2027-01-01T15:00:00.000Z",
+      "date": "2027-01-01",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/2780a853-6dab-4895-b270-eee40d06bb86",
+      "players": [
+        "BaronZA",
+        "beefyburger",
+        "Blind Sniper",
+        "BroY",
+        "cassionunes",
+        "Ferdz10",
+        "First_Ink",
+        "Goudacris",
+        "guest_DSS0R5YA",
+        "Hardhead",
+        "ichiban一番",
+        "Ichiyumyum",
+        "Igor Machado",
+        "Iwo",
+        "jolly9919",
+        "Jupiter",
+        "Manooh",
+        "Oscarredo",
+        "PabloAlfa",
+        "pipa-popa",
+        "PsychicOtter",
+        "RorschachPallu",
+        "Sedoff 🇫🇷",
+        "Son-goku6",
+        "Vanz91",
+        "wizor",
+        "Woolfram",
+        "Zanek"
+      ],
+      "playerCount": 28,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "jolly9919",
+              "b": "guest_DSS0R5YA",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Hardhead",
+              "b": "Woolfram",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Jupiter",
+              "b": "Son-goku6",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Vanz91",
+              "b": "Iwo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "wizor",
+              "b": "Ferdz10",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "First_Ink",
+              "b": "RorschachPallu",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Goudacris",
+              "b": "beefyburger",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Oscarredo",
+              "b": "ichiban一番",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Zanek",
+              "b": "Igor Machado",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "PsychicOtter",
+              "b": "PabloAlfa",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Manooh",
+              "b": "Sedoff 🇫🇷",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "pipa-popa",
+              "b": "BaronZA",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Blind Sniper",
+              "b": "Ichiyumyum",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "BroY",
+              "b": "cassionunes",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "beefyburger",
+              "b": "guest_DSS0R5YA",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "BroY",
+              "b": "ichiban一番",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Iwo",
+              "b": "Sedoff 🇫🇷",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "BaronZA",
+              "b": "wizor",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "PsychicOtter",
+              "b": "Woolfram",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Son-goku6",
+              "b": "Zanek",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Ichiyumyum",
+              "b": "RorschachPallu",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "First_Ink",
+              "b": "PabloAlfa",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Jupiter",
+              "b": "Hardhead",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Igor Machado",
+              "b": "cassionunes",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "pipa-popa",
+              "b": "Manooh",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "jolly9919",
+              "b": "Oscarredo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 0,
+              "result": "double_no_show",
+              "status": "double_no_show",
+              "video": ""
+            },
+            {
+              "a": "Goudacris",
+              "b": "Ferdz10",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Vanz91",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "swiss",
+          "label": "Round 3",
+          "matches": [
+            {
+              "a": "beefyburger",
+              "b": "Iwo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Zanek",
+              "b": "Woolfram",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "BaronZA",
+              "b": "ichiban一番",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Ichiyumyum",
+              "b": "Vanz91",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Sedoff 🇫🇷",
+              "b": "Igor Machado",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "wizor",
+              "b": "guest_DSS0R5YA",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "PsychicOtter",
+              "b": "Hardhead",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Goudacris",
+              "b": "Manooh",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "First_Ink",
+              "b": "Jupiter",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "PabloAlfa",
+              "b": "Ferdz10",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "kind": "swiss",
+          "label": "Round 4",
+          "matches": [
+            {
+              "a": "Zanek",
+              "b": "beefyburger",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "BaronZA",
+              "b": "Ichiyumyum",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Woolfram",
+              "b": "ichiban一番",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Iwo",
+              "b": "wizor",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Goudacris",
+              "b": "Igor Machado",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Hardhead",
+              "b": "Vanz91",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "guest_DSS0R5YA",
+              "b": "Sedoff 🇫🇷",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Ferdz10",
+              "b": "Jupiter",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Manooh",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "kind": "swiss",
+          "label": "Round 5",
+          "matches": [
+            {
+              "a": "beefyburger",
+              "b": "Ichiyumyum",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "BaronZA",
+              "b": "Iwo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Goudacris",
+              "b": "ichiban一番",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Hardhead",
+              "b": "Igor Machado",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Woolfram",
+              "b": "wizor",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Manooh",
+              "b": "Jupiter",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Sedoff 🇫🇷",
+              "b": "Vanz91",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "guest_DSS0R5YA",
+              "b": "Ferdz10",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "kind": "elimination",
+          "label": "Quarterfinals",
+          "matches": [
+            {
+              "a": "Ichiyumyum",
+              "b": "Sedoff 🇫🇷",
+              "seedA": 1,
+              "seedB": 8,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Goudacris",
+              "b": "Igor Machado",
+              "seedA": 4,
+              "seedB": 5,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "beefyburger",
+              "b": "Woolfram",
+              "seedA": 2,
+              "seedB": 7,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Iwo",
+              "b": "ichiban一番",
+              "seedA": 3,
+              "seedB": 6,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "Sedoff 🇫🇷",
+              "b": "Igor Machado",
+              "seedA": 8,
+              "seedB": 5,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "beefyburger",
+              "b": "Iwo",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "Igor Machado",
+              "b": "beefyburger",
+              "seedA": 5,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 6,
+          "kind": "elimination",
+          "label": "Quarterfinals",
+          "matches": [
+            {
+              "a": "Ichiyumyum",
+              "b": "Sedoff 🇫🇷",
+              "seedA": 1,
+              "seedB": 8,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Goudacris",
+              "b": "Igor Machado",
+              "seedA": 4,
+              "seedB": 5,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "beefyburger",
+              "b": "Woolfram",
+              "seedA": 2,
+              "seedB": 7,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Iwo",
+              "b": "ichiban一番",
+              "seedA": 3,
+              "seedB": 6,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "Sedoff 🇫🇷",
+              "b": "Igor Machado",
+              "seedA": 8,
+              "seedB": 5,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "beefyburger",
+              "b": "Iwo",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 8,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "Igor Machado",
+              "b": "beefyburger",
+              "seedA": 5,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "Igor Machado"
+    },
     {
       "id": "fd71681c-0346-46a5-a333-1a0492eae0cd",
       "name": "Free entry Pauper — Fri 1 Jan",
