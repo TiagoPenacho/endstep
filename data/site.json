@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-01T23:01:30.317290+00:00",
+  "updatedAt": "2027-01-01T23:24:24.990193+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -10,6 +10,363 @@
     "Standard"
   ],
   "events": [
+    {
+      "id": "732c8a9d-f954-49aa-aeb0-9373a00e7ddf",
+      "name": "Free entry Modern — Fri 1 Jan",
+      "format": "Modern",
+      "startsAt": "2027-01-01T21:00:00.000Z",
+      "date": "2027-01-01",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/732c8a9d-f954-49aa-aeb0-9373a00e7ddf",
+      "players": [
+        "Blind Sniper",
+        "bruno_bilali",
+        "Chunkier",
+        "Confuchos",
+        "Faldrick",
+        "Felice",
+        "flanpig",
+        "Tia88",
+        "Totem",
+        "Zazen93",
+        "Zocco2222"
+      ],
+      "playerCount": 11,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "Faldrick",
+              "b": "Blind Sniper",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Confuchos",
+              "b": "Zazen93",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Chunkier",
+              "b": "Felice",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Tia88",
+              "b": "bruno_bilali",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Zocco2222",
+              "b": "flanpig",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Totem",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "Chunkier",
+              "b": "Tia88",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Confuchos",
+              "b": "Zocco2222",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Faldrick",
+              "b": "Totem",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Blind Sniper",
+              "b": "flanpig",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Felice",
+              "b": "bruno_bilali",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "swiss",
+          "label": "Round 3",
+          "matches": [
+            {
+              "a": "Chunkier",
+              "b": "Confuchos",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Faldrick",
+              "b": "Tia88",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Totem",
+              "b": "flanpig",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Felice",
+              "b": "Blind Sniper",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "kind": "swiss",
+          "label": "Round 4",
+          "matches": [
+            {
+              "a": "Chunkier",
+              "b": "Faldrick",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Confuchos",
+              "b": "flanpig",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Felice",
+              "b": "Totem",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Tia88",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "Chunkier",
+              "b": "Tia88",
+              "seedA": 1,
+              "seedB": 4,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Faldrick",
+              "b": "flanpig",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "Chunkier",
+              "b": "Faldrick",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 5,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "Chunkier",
+              "b": "Tia88",
+              "seedA": 1,
+              "seedB": 4,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Faldrick",
+              "b": "flanpig",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "Chunkier",
+              "b": "Faldrick",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "Chunkier"
+    },
     {
       "id": "ed1c36dc-7a5f-4881-8749-c21a6b269ca6",
       "name": "Free entry Pauper — Fri 1 Jan",
@@ -9488,6 +9845,7 @@
         "Enrico.83",
         "First_Ink",
         "FuransuHime",
+        "GabboEffe",
         "giongiongiongion",
         "hello?",
         "hraccislo7",
@@ -9514,7 +9872,6 @@
         "RafaelMary",
         "Ramfred",
         "Rombonji",
-        "SakkoFood",
         "SalvoPowerMagic93",
         "Shadow_Ghost",
         "slacked",
@@ -9550,7 +9907,7 @@
               "video": ""
             },
             {
-              "a": "SakkoFood",
+              "a": "GabboEffe",
               "b": "RafaelMary",
               "seedA": null,
               "seedB": null,
@@ -9898,7 +10255,7 @@
           "label": "Round 2",
           "matches": [
             {
-              "a": "SakkoFood",
+              "a": "GabboEffe",
               "b": "Pauperon De Pauperoni",
               "seedA": null,
               "seedB": null,
@@ -10256,7 +10613,7 @@
               "video": "https://youtu.be/Q2Wbfg3YG_4"
             },
             {
-              "a": "SakkoFood",
+              "a": "GabboEffe",
               "b": "Niki Jiki",
               "seedA": null,
               "seedB": null,
@@ -10483,7 +10840,7 @@
           "matches": [
             {
               "a": "spebbers",
-              "b": "SakkoFood",
+              "b": "GabboEffe",
               "seedA": null,
               "seedB": null,
               "gamesA": 2,
@@ -10709,7 +11066,7 @@
               "video": ""
             },
             {
-              "a": "SakkoFood",
+              "a": "GabboEffe",
               "b": "Eclipse",
               "seedA": null,
               "seedB": null,
@@ -10880,7 +11237,7 @@
               "video": ""
             },
             {
-              "a": "SakkoFood",
+              "a": "GabboEffe",
               "b": "jackflint",
               "seedA": null,
               "seedB": null,
