@@ -1,0 +1,5 @@
+data/raw/
+data/league.json
+data/*.json
+!data/site.json
+__pycache__/
