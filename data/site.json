@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T13:09:55.680236+00:00",
+  "updatedAt": "2027-01-02T13:25:34.871020+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -1387,7 +1387,7 @@
               "gamesB": 0,
               "result": "a",
               "status": "reported",
-              "video": ""
+              "video": "https://youtu.be/jTlkYqMYLTg"
             },
             {
               "a": "ZodiacWarlock",
@@ -1436,7 +1436,7 @@
               "gamesB": 0,
               "result": "a",
               "status": "reported",
-              "video": ""
+              "video": "https://youtu.be/jTlkYqMYLTg"
             },
             {
               "a": "ZodiacWarlock",
