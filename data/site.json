@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T03:03:38.880489+00:00",
+  "updatedAt": "2027-01-02T03:08:18.984958+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -10,6 +10,42 @@
     "Standard"
   ],
   "events": [
+    {
+      "id": "a412a91f-02fd-49d0-83ed-430fe48af40d",
+      "name": "Modern Tournament #2 by TiagoPenacho",
+      "format": "Modern",
+      "startsAt": "2027-01-02T03:00:00.000Z",
+      "date": "2027-01-02",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/a412a91f-02fd-49d0-83ed-430fe48af40d",
+      "players": [
+        "Cybourg",
+        "Richard the Wizard"
+      ],
+      "playerCount": 2,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "Richard the Wizard",
+              "b": "Cybourg",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [],
+      "champion": "Cybourg"
+    },
     {
       "id": "d71abe09-399b-4a08-8956-65e4800f2f33",
       "name": "Modern Tournament #1 by TiagoPenacho",
