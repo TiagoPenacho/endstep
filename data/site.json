@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T06:52:23.328749+00:00",
+  "updatedAt": "2027-01-02T07:05:53.909421+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -10,6 +10,118 @@
     "Standard"
   ],
   "events": [
+    {
+      "id": "c73c51e4-63b5-4d6d-bff6-7eb4a6374ab6",
+      "name": "Pauper Tournament #3 by TiagoPenacho",
+      "format": "Pauper",
+      "startsAt": "2027-01-02T06:00:00.000Z",
+      "date": "2027-01-02",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/c73c51e4-63b5-4d6d-bff6-7eb4a6374ab6",
+      "players": [
+        "LordGlitterSparkles",
+        "PrimordialMat",
+        "🧨 DI ROCCO"
+      ],
+      "playerCount": 3,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "🧨 DI ROCCO",
+              "b": "LordGlitterSparkles",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "PrimordialMat",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "🧨 DI ROCCO",
+              "b": "PrimordialMat",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "LordGlitterSparkles",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "🧨 DI ROCCO",
+              "b": "PrimordialMat",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 3,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "🧨 DI ROCCO",
+              "b": "PrimordialMat",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "PrimordialMat"
+    },
     {
       "id": "23d367c8-461c-4f53-a15e-ddfb39314c7e",
       "name": "Premodern Tournament #2 by TiagoPenacho",
