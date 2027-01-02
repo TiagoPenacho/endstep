@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T16:44:30.686415+00:00",
+  "updatedAt": "2027-01-02T17:11:08.148135+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -10,6 +10,274 @@
     "Standard"
   ],
   "events": [
+    {
+      "id": "1a5b9479-283b-4ead-aada-53a4d0752539",
+      "name": "Modern Tournament #6 by TiagoPenacho",
+      "format": "Modern",
+      "startsAt": "2027-01-02T15:00:00.000Z",
+      "date": "2027-01-02",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/1a5b9479-283b-4ead-aada-53a4d0752539",
+      "players": [
+        "Cambu_02",
+        "CarlTaut",
+        "Confuchos",
+        "Davidos402",
+        "Gianboss99k#5858",
+        "giox96.",
+        "Minh"
+      ],
+      "playerCount": 7,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "Minh",
+              "b": "giox96.",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Gianboss99k#5858",
+              "b": "Davidos402",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Confuchos",
+              "b": "Cambu_02",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "CarlTaut",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "Confuchos",
+              "b": "giox96.",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Davidos402",
+              "b": "CarlTaut",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Gianboss99k#5858",
+              "b": "Minh",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Cambu_02",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "swiss",
+          "label": "Round 3",
+          "matches": [
+            {
+              "a": "giox96.",
+              "b": "Davidos402",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CarlTaut",
+              "b": "Confuchos",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Minh",
+              "b": "Cambu_02",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Gianboss99k#5858",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "giox96.",
+              "b": "Confuchos",
+              "seedA": 1,
+              "seedB": 4,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Davidos402",
+              "b": "Minh",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "giox96.",
+              "b": "Davidos402",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 4,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "giox96.",
+              "b": "Confuchos",
+              "seedA": 1,
+              "seedB": 4,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Davidos402",
+              "b": "Minh",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "giox96.",
+              "b": "Davidos402",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "Davidos402"
+    },
     {
       "id": "90caa2a4-53be-4bd0-8e77-9efe9da2652e",
       "name": "Modern Tournament #5 by TiagoPenacho",
