@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T00:33:06.248553+00:00",
+  "updatedAt": "2027-01-02T01:32:21.344387+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -10,6 +10,148 @@
     "Standard"
   ],
   "events": [
+    {
+      "id": "d71abe09-399b-4a08-8956-65e4800f2f33",
+      "name": "Modern Tournament #1 by TiagoPenacho",
+      "format": "Modern",
+      "startsAt": "2027-01-02T00:00:00.000Z",
+      "date": "2027-01-02",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/d71abe09-399b-4a08-8956-65e4800f2f33",
+      "players": [
+        "Cybourg",
+        "Meirelo",
+        "Sal C",
+        "SAURONELCRAKK"
+      ],
+      "playerCount": 4,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "SAURONELCRAKK",
+              "b": "Sal C",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Cybourg",
+              "b": "Meirelo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "Sal C",
+              "b": "Meirelo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "SAURONELCRAKK",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "swiss",
+          "label": "Round 3",
+          "matches": [
+            {
+              "a": "Meirelo",
+              "b": "SAURONELCRAKK",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Sal C",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "Meirelo",
+              "b": "Sal C",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 4,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "Meirelo",
+              "b": "Sal C",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "Meirelo"
+    },
     {
       "id": "732c8a9d-f954-49aa-aeb0-9373a00e7ddf",
       "name": "Free entry Modern — Fri 1 Jan",
