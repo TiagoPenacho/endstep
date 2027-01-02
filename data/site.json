@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T14:04:35.494824+00:00",
+  "updatedAt": "2027-01-02T14:12:29.945464+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -2145,7 +2145,7 @@
               "gamesB": 2,
               "result": "b",
               "status": "reported",
-              "video": ""
+              "video": "https://youtu.be/rhcBn2IMfao"
             },
             {
               "a": "Trashmaster_Reyes",
@@ -2245,7 +2245,7 @@
               "gamesB": 2,
               "result": "b",
               "status": "reported",
-              "video": ""
+              "video": "https://youtu.be/rhcBn2IMfao"
             },
             {
               "a": "Trashmaster_Reyes",
