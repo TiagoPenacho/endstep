@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T19:32:25.921089+00:00",
+  "updatedAt": "2027-01-02T20:08:50.638031+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -277,6 +277,590 @@
         }
       ],
       "champion": "Davidos402"
+    },
+    {
+      "id": "db9665b9-972c-44f4-9a21-1a13c9470ff7",
+      "name": "Premodern Tournament #6 by TiagoPenacho",
+      "format": "Premodern",
+      "startsAt": "2027-01-02T15:00:00.000Z",
+      "date": "2027-01-02",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/db9665b9-972c-44f4-9a21-1a13c9470ff7",
+      "players": [
+        "adlerwolf_ttv_yt",
+        "bonzu",
+        "Caracola",
+        "citrolaak6",
+        "CrabMonsieur",
+        "dudemanohwait",
+        "Emi!.",
+        "Empandens",
+        "fuminghermit",
+        "Gaverion",
+        "Leemo",
+        "micio85",
+        "nippe",
+        "Remoh_Bando",
+        "Schmittenator",
+        "Zitrote"
+      ],
+      "playerCount": 16,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "fuminghermit",
+              "b": "Zitrote",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "bonzu",
+              "b": "nippe",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CrabMonsieur",
+              "b": "Schmittenator",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "dudemanohwait",
+              "b": "Caracola",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "micio85",
+              "b": "Empandens",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "adlerwolf_ttv_yt",
+              "b": "Leemo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "citrolaak6",
+              "b": "Gaverion",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Remoh_Bando",
+              "b": "Emi!.",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "Emi!.",
+              "b": "fuminghermit",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "bonzu",
+              "b": "CrabMonsieur",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Leemo",
+              "b": "Gaverion",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Empandens",
+              "b": "Caracola",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "citrolaak6",
+              "b": "adlerwolf_ttv_yt",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "dudemanohwait",
+              "b": "Schmittenator",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Zitrote",
+              "b": "Remoh_Bando",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "nippe",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "swiss",
+          "label": "Round 3",
+          "matches": [
+            {
+              "a": "fuminghermit",
+              "b": "Leemo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CrabMonsieur",
+              "b": "Empandens",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "bonzu",
+              "b": "Caracola",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Emi!.",
+              "b": "adlerwolf_ttv_yt",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Zitrote",
+              "b": "Gaverion",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "nippe",
+              "b": "dudemanohwait",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Schmittenator",
+              "b": "citrolaak6",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Remoh_Bando",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "kind": "swiss",
+          "label": "Round 4",
+          "matches": [
+            {
+              "a": "Leemo",
+              "b": "CrabMonsieur",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "fuminghermit",
+              "b": "bonzu",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "adlerwolf_ttv_yt",
+              "b": "Empandens",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Zitrote",
+              "b": "dudemanohwait",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 0,
+              "result": "draw",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "nippe",
+              "b": "Schmittenator",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Gaverion",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "kind": "elimination",
+          "label": "Quarterfinals",
+          "matches": [
+            {
+              "a": "Leemo",
+              "b": "adlerwolf_ttv_yt",
+              "seedA": 1,
+              "seedB": 8,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Empandens",
+              "b": "Zitrote",
+              "seedA": 4,
+              "seedB": 5,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CrabMonsieur",
+              "b": "Gaverion",
+              "seedA": 2,
+              "seedB": 7,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "fuminghermit",
+              "b": "dudemanohwait",
+              "seedA": 3,
+              "seedB": 6,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "Leemo",
+              "b": "Empandens",
+              "seedA": 1,
+              "seedB": 4,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CrabMonsieur",
+              "b": "fuminghermit",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "Empandens",
+              "b": "CrabMonsieur",
+              "seedA": 4,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 5,
+          "kind": "elimination",
+          "label": "Quarterfinals",
+          "matches": [
+            {
+              "a": "Leemo",
+              "b": "adlerwolf_ttv_yt",
+              "seedA": 1,
+              "seedB": 8,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Empandens",
+              "b": "Zitrote",
+              "seedA": 4,
+              "seedB": 5,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CrabMonsieur",
+              "b": "Gaverion",
+              "seedA": 2,
+              "seedB": 7,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "fuminghermit",
+              "b": "dudemanohwait",
+              "seedA": 3,
+              "seedB": 6,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "Leemo",
+              "b": "Empandens",
+              "seedA": 1,
+              "seedB": 4,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CrabMonsieur",
+              "b": "fuminghermit",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "Empandens",
+              "b": "CrabMonsieur",
+              "seedA": 4,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "Empandens"
     },
     {
       "id": "90caa2a4-53be-4bd0-8e77-9efe9da2652e",
@@ -2023,6 +2607,7 @@
       "url": "https://endstep.cc/tournaments/23d367c8-461c-4f53-a15e-ddfb39314c7e",
       "players": [
         "adlerwolf_ttv_yt",
+        "deleted_5fce8a84cbcb47359674e19c",
         "Dr.T33th",
         "Emi!.",
         "Empandens",
@@ -2032,7 +2617,6 @@
         "jurassic martin",
         "kohlberticus",
         "max_o_mago",
-        "Rocky#7330",
         "Samsonite",
         "Sebagol19",
         "Sebas_14",
@@ -2149,7 +2733,7 @@
               "video": ""
             },
             {
-              "a": "Rocky#7330",
+              "a": "deleted_5fce8a84cbcb47359674e19c",
               "b": "",
               "seedA": null,
               "seedB": null,
@@ -2211,7 +2795,7 @@
             },
             {
               "a": "TAL",
-              "b": "Rocky#7330",
+              "b": "deleted_5fce8a84cbcb47359674e19c",
               "seedA": null,
               "seedB": null,
               "gamesA": 2,
