@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T07:05:55.515196+00:00",
+  "updatedAt": "2027-01-02T07:11:44.272524+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -694,6 +694,549 @@
       ],
       "topCut": [],
       "champion": "Cybourg"
+    },
+    {
+      "id": "e5a4a424-fd2f-4953-b7e7-7c93d46c2587",
+      "name": "Pauper Tournament #2 by TiagoPenacho",
+      "format": "Pauper",
+      "startsAt": "2027-01-02T03:00:00.000Z",
+      "date": "2027-01-02",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/e5a4a424-fd2f-4953-b7e7-7c93d46c2587",
+      "players": [
+        "alanqueirosmoraes",
+        "brunogrull",
+        "CamoGuy64",
+        "Cybourg",
+        "felipeaalex",
+        "guest_8foQcLlx",
+        "Ichiyumyum",
+        "Jomarie_Reyes",
+        "juliogregio",
+        "Llandi",
+        "midgame",
+        "ray.dulaa",
+        "Sabugo",
+        "Sakara141",
+        "Trashmaster_Reyes",
+        "Uzucrack_Naruto"
+      ],
+      "playerCount": 16,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "CamoGuy64",
+              "b": "Ichiyumyum",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "guest_8foQcLlx",
+              "b": "ray.dulaa",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Sakara141",
+              "b": "Jomarie_Reyes",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "juliogregio",
+              "b": "Llandi",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "alanqueirosmoraes",
+              "b": "midgame",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Trashmaster_Reyes",
+              "b": "felipeaalex",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Uzucrack_Naruto",
+              "b": "brunogrull",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Cybourg",
+              "b": "Sabugo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "Sabugo",
+              "b": "juliogregio",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 0,
+              "result": "draw",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "alanqueirosmoraes",
+              "b": "Trashmaster_Reyes",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CamoGuy64",
+              "b": "guest_8foQcLlx",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "brunogrull",
+              "b": "Sakara141",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Jomarie_Reyes",
+              "b": "Uzucrack_Naruto",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "ray.dulaa",
+              "b": "felipeaalex",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "midgame",
+              "b": "Ichiyumyum",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "swiss",
+          "label": "Round 3",
+          "matches": [
+            {
+              "a": "alanqueirosmoraes",
+              "b": "Sakara141",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CamoGuy64",
+              "b": "Sabugo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "juliogregio",
+              "b": "Trashmaster_Reyes",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Jomarie_Reyes",
+              "b": "midgame",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "brunogrull",
+              "b": "ray.dulaa",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Ichiyumyum",
+              "b": "Uzucrack_Naruto",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 0,
+              "result": "double_no_show",
+              "status": "double_no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "kind": "swiss",
+          "label": "Round 4",
+          "matches": [
+            {
+              "a": "alanqueirosmoraes",
+              "b": "CamoGuy64",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Sakara141",
+              "b": "Trashmaster_Reyes",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Jomarie_Reyes",
+              "b": "brunogrull",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Sabugo",
+              "b": "ray.dulaa",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "juliogregio",
+              "b": "Uzucrack_Naruto",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "kind": "elimination",
+          "label": "Quarterfinals",
+          "matches": [
+            {
+              "a": "alanqueirosmoraes",
+              "b": "Sabugo",
+              "seedA": 1,
+              "seedB": 8,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "brunogrull",
+              "b": "juliogregio",
+              "seedA": 4,
+              "seedB": 5,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Trashmaster_Reyes",
+              "b": "Jomarie_Reyes",
+              "seedA": 2,
+              "seedB": 7,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CamoGuy64",
+              "b": "Sakara141",
+              "seedA": 3,
+              "seedB": 6,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "alanqueirosmoraes",
+              "b": "juliogregio",
+              "seedA": 1,
+              "seedB": 5,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Jomarie_Reyes",
+              "b": "CamoGuy64",
+              "seedA": 7,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "juliogregio",
+              "b": "Jomarie_Reyes",
+              "seedA": 5,
+              "seedB": 7,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 5,
+          "kind": "elimination",
+          "label": "Quarterfinals",
+          "matches": [
+            {
+              "a": "alanqueirosmoraes",
+              "b": "Sabugo",
+              "seedA": 1,
+              "seedB": 8,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "brunogrull",
+              "b": "juliogregio",
+              "seedA": 4,
+              "seedB": 5,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Trashmaster_Reyes",
+              "b": "Jomarie_Reyes",
+              "seedA": 2,
+              "seedB": 7,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "CamoGuy64",
+              "b": "Sakara141",
+              "seedA": 3,
+              "seedB": 6,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 6,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "alanqueirosmoraes",
+              "b": "juliogregio",
+              "seedA": 1,
+              "seedB": 5,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Jomarie_Reyes",
+              "b": "CamoGuy64",
+              "seedA": 7,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 7,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "juliogregio",
+              "b": "Jomarie_Reyes",
+              "seedA": 5,
+              "seedB": 7,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "juliogregio"
     },
     {
       "id": "82a933bf-113c-49f9-a52a-98985b4f368a",
