@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T07:11:44.272524+00:00",
+  "updatedAt": "2027-01-02T07:16:58.218658+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -10,6 +10,149 @@
     "Standard"
   ],
   "events": [
+    {
+      "id": "4d6d34b1-7161-4d3a-b0a6-3f88994c20d3",
+      "name": "Premodern Tournament #3 by TiagoPenacho",
+      "format": "Premodern",
+      "startsAt": "2027-01-02T06:00:00.000Z",
+      "date": "2027-01-02",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/4d6d34b1-7161-4d3a-b0a6-3f88994c20d3",
+      "players": [
+        "CafeCafe",
+        "Dr.T33th",
+        "el mestizo",
+        "Free"
+      ],
+      "playerCount": 4,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "CafeCafe",
+              "b": "el mestizo",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Dr.T33th",
+              "b": "Free",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "Dr.T33th",
+              "b": "CafeCafe",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "el mestizo",
+              "b": "Free",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 0,
+              "gamesB": 2,
+              "result": "b",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "swiss",
+          "label": "Round 3",
+          "matches": [
+            {
+              "a": "CafeCafe",
+              "b": "Dr.T33th",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            },
+            {
+              "a": "Free",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "CafeCafe",
+              "b": "Free",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 4,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "CafeCafe",
+              "b": "Free",
+              "seedA": 1,
+              "seedB": 2,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "no_show",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "CafeCafe"
+    },
     {
       "id": "c73c51e4-63b5-4d6d-bff6-7eb4a6374ab6",
       "name": "Pauper Tournament #3 by TiagoPenacho",
