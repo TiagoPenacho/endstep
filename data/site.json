@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T10:05:16.154534+00:00",
+  "updatedAt": "2027-01-02T10:35:59.026219+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -901,7 +901,7 @@
               "gamesB": 2,
               "result": "b",
               "status": "reported",
-              "video": ""
+              "video": "https://youtu.be/Q0ojIc2rK_U"
             }
           ]
         }
@@ -950,7 +950,7 @@
               "gamesB": 2,
               "result": "b",
               "status": "reported",
-              "video": ""
+              "video": "https://youtu.be/Q0ojIc2rK_U"
             }
           ]
         }
