@@ -1,6 +1,6 @@
 {
   "name": "Endstep Tournaments",
-  "updatedAt": "2027-01-02T13:57:44.624252+00:00",
+  "updatedAt": "2027-01-02T14:04:06.262013+00:00",
   "formats": [
     "Legacy",
     "Modern",
@@ -10,6 +10,276 @@
     "Standard"
   ],
   "events": [
+    {
+      "id": "90caa2a4-53be-4bd0-8e77-9efe9da2652e",
+      "name": "Modern Tournament #5 by TiagoPenacho",
+      "format": "Modern",
+      "startsAt": "2027-01-02T12:00:00.000Z",
+      "date": "2027-01-02",
+      "status": "complete",
+      "url": "https://endstep.cc/tournaments/90caa2a4-53be-4bd0-8e77-9efe9da2652e",
+      "players": [
+        "czaaarny",
+        "I Need a doctor",
+        "lamborjomi",
+        "micheleiuliano1994",
+        "Pellerator",
+        "Son-goku6",
+        "T25",
+        "Zitrote"
+      ],
+      "playerCount": 8,
+      "rounds": [
+        {
+          "number": 1,
+          "kind": "swiss",
+          "label": "Round 1",
+          "matches": [
+            {
+              "a": "lamborjomi",
+              "b": "Zitrote",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "T25",
+              "b": "micheleiuliano1994",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "I Need a doctor",
+              "b": "Son-goku6",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Pellerator",
+              "b": "czaaarny",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "kind": "swiss",
+          "label": "Round 2",
+          "matches": [
+            {
+              "a": "Pellerator",
+              "b": "micheleiuliano1994",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "I Need a doctor",
+              "b": "lamborjomi",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Son-goku6",
+              "b": "T25",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Zitrote",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "kind": "swiss",
+          "label": "Round 3",
+          "matches": [
+            {
+              "a": "micheleiuliano1994",
+              "b": "lamborjomi",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Zitrote",
+              "b": "Pellerator",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "T25",
+              "b": "I Need a doctor",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Son-goku6",
+              "b": "",
+              "seedA": null,
+              "seedB": null,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "bye",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "lamborjomi",
+              "b": "T25",
+              "seedA": 1,
+              "seedB": 4,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Zitrote",
+              "b": "micheleiuliano1994",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "lamborjomi",
+              "b": "micheleiuliano1994",
+              "seedA": 1,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "topCut": [
+        {
+          "number": 4,
+          "kind": "elimination",
+          "label": "Semifinals",
+          "matches": [
+            {
+              "a": "lamborjomi",
+              "b": "T25",
+              "seedA": 1,
+              "seedB": 4,
+              "gamesA": 2,
+              "gamesB": 1,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            },
+            {
+              "a": "Zitrote",
+              "b": "micheleiuliano1994",
+              "seedA": 2,
+              "seedB": 3,
+              "gamesA": 1,
+              "gamesB": 2,
+              "result": "b",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        },
+        {
+          "number": 5,
+          "kind": "elimination",
+          "label": "Final",
+          "matches": [
+            {
+              "a": "lamborjomi",
+              "b": "micheleiuliano1994",
+              "seedA": 1,
+              "seedB": 3,
+              "gamesA": 2,
+              "gamesB": 0,
+              "result": "a",
+              "status": "reported",
+              "video": ""
+            }
+          ]
+        }
+      ],
+      "champion": "lamborjomi"
+    },
     {
       "id": "abb91ab8-44c2-4d70-8cfc-5811f0a93c6b",
       "name": "Pauper Tournament #4 by TiagoPenacho",
